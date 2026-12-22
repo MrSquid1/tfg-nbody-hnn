@@ -1,6 +1,6 @@
 # Red hamiltoniana para el campo gravitatorio lejano en cúmulos estelares
 
-Trabajo Fin de Grado · **Autor:** Daniel · **Tutor/a:** _(por completar)_ · Curso 2026–2027
+Trabajo Fin de Grado · **Autor:** Daniel · **Tutor/a:** _(Rodrigo Blasco Chicano)_ · Curso 2026–2027
 
 ## Idea
 
