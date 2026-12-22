@@ -47,7 +47,7 @@ Las fuerzas salen de **F** = −∇U por autograd. Así el integrador sigue sien
 
 ```bash
 pip install numpy matplotlib jupyter
-jupyter notebook simulador/N_cuerpos_corregido.ipynb
+jupyter notebook simulador/N_cuerpos_notebook.ipynb
 ```
 
 Probado con Python 3.13. Para guardar el vídeo en MP4 hace falta ffmpeg; si no está, se guarda en GIF. La sección del colapso frío tarda unos 2 minutos. Las fases siguientes añadirán PyTorch y SciPy.
