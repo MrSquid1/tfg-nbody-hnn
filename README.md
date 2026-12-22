@@ -2,8 +2,6 @@
 
 Trabajo Fin de Grado · **Autor:** Daniel · **Tutor/a:** _(por completar)_ · Curso 2026–2027
 
-> **Estado (diciembre de 2026):** el simulador de N cuerpos está terminado y validado. El enfoque de la red está definido, pero todavía puede cambiar.
-
 ## Idea
 
 [Saz Ulibarrena et al. (2024)](https://arxiv.org/abs/2310.20398) aceleran la integración de sistemas planetarios con un integrador híbrido: WHFast resuelve las órbitas keplerianas alrededor del Sol y una red neuronal hamiltoniana (HNN) aprende las perturbaciones entre planetas.
@@ -70,7 +68,7 @@ tfg-nbody-hnn/
 
 | Fase | Fechas | Objetivo |
 |---|---|---|
-| ✅ Simulador | hasta el 18 dic | Leapfrog validado y generación de snapshots |
+| (Completo) Simulador | hasta el 18 dic | Leapfrog validado y generación de snapshots |
 | 1. Preparación | 18 dic – 10 ene | Lecturas, autograd y separar campo cercano y lejano en el simulador |
 | Exámenes | 11 – 22 ene | Sin trabajo del TFG |
 | 2. Datos | 23 ene – 8 feb | Datasets con N = 10³–10⁴, referencia con random features y elección de r_s |
